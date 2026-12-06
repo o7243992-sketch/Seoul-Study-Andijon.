@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Andijon shahridagi Seoul Study o‘quv markazi — Koreys tili, Ingliz tili, Rus tili, IELTS, TOPIK va boshlang‘ich til kurslari." />
+  <title>Seoul Study — Andijondagi Zamonaviy Til va Ta’lim Markazi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Asosiy mazmunga o‘tish</a>
+
+  <!-- Navigatsiya paneli -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#home" class="brand-logo" aria-label="Seoul Study bosh sahifa">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="36" height="36" fill="none">
+            <rect width="40" height="40" rx="11" fill="#0B1F4A" />
+            <circle cx="20" cy="20" r="10.5" stroke="#FFFFFF" stroke-width="2" />
+            <path d="M12.5 17.5C15.2 14.2 18.2 14.2 20 17.5C21.8 20.8 24.8 20.8 27.5 17.5" stroke="#D92338" stroke-width="2.4" stroke-linecap="round" />
+            <path d="M12.5 23.5C15.2 26.8 18.2 26.8 20 23.5C21.8 20.2 24.8 20.2 27.5 23.5" stroke="#3B82F6" stroke-width="2.2" stroke-linecap="round" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>SEOUL STUDY</strong>
+          <small class="brand-kr" lang="ko">서울 스터디 · ANDIJON</small>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Asosiy menyu">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active" data-section="home">Bosh sahifa</a></li>
+          <li><a href="#about" class="nav-link" data-section="about">Biz haqimizda</a></li>
+          <li><a href="#courses" class="nav-link" data-section="courses">Kurslar</a></li>
+          <li><a href="#teachers" class="nav-link" data-section="teachers">O‘qituvchilar</a></li>
+          <li><a href="#gallery" class="nav-link" data-section="gallery">Galereya</a></li>
+          <li><a href="#reviews" class="nav-link" data-section="reviews">Fikrlar</a></li>
+          <li><a href="#contact" class="nav-link" data-section="contact">Aloqa</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn-primary btn-sm" data-open-enroll>Kursga yozilish</button>
+        <button
+          type="button"
+          class="burger-btn"
+          id="burgerBtn"
+          aria-label="Mobil menyuni ochish"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobil menyu -->
+  <div class="mobile-drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="mobile-drawer" id="mobileDrawer" aria-label="Mobil navigatsiya menyusi" hidden>
+    <div class="mobile-drawer-header">
+      <span class="brand-name-mobile">SEOUL STUDY</span>
+      <button type="button" class="icon-close-btn" id="closeDrawerBtn" aria-label="Mobil menyuni yopish">&times;</button>
+    </div>
+    <ul class="mobile-nav-list">
+      <li><a href="#home" class="mobile-nav-link">Bosh sahifa</a></li>
+      <li><a href="#about" class="mobile-nav-link">Biz haqimizda</a></li>
+      <li><a href="#courses" class="mobile-nav-link">Kurslar</a></li>
+      <li><a href="#teachers" class="mobile-nav-link">O‘qituvchilar</a></li>
+      <li><a href="#gallery" class="mobile-nav-link">Galereya</a></li>
+      <li><a href="#reviews" class="mobile-nav-link">O‘quvchilar fikrlari</a></li>
+      <li><a href="#contact" class="mobile-nav-link">Aloqa</a></li>
+    </ul>
+    <div class="mobile-drawer-cta">
+      <button type="button" class="btn btn-primary btn-full" data-open-enroll>Kursga yozilish</button>
+    </div>
+  </aside>
+
+  <main id="main-content">
+    <!-- Bosh sahifa / Hero -->
+    <section id="home" class="hero-section reveal-section">
+      <div class="hero-bg-grid" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-eyebrow">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Andijon shahri · Koreys va xorijiy tillar markazi</span>
+          </div>
+          <h1 class="hero-title">Kelajagingiz sari birinchi qadamni Seoul Study bilan boshlang!</h1>
+          <p class="hero-subtitle">
+            Seoul Study o‘quv markazida zamonaviy metodika, kuchli amaliyot va qulay o‘quv muhiti uyg‘unlashgan. Koreys tili, TOPIK, IELTS, ingliz va rus tillarini bosqichma-bosqich ishonch bilan o‘rganing.
+          </p>
+          <div class="hero-cta-group">
+            <button type="button" class="btn btn-primary btn-lg" data-open-enroll>Kurslarga yozilish</button>
+            <a href="#courses" class="btn btn-outline btn-lg">Kurslarni ko‘rish</a>
+          </div>
+          <div class="hero-trust-row">
+            <div class="trust-pill">
+              <strong lang="ko">한국어 · ENGLISH · РУССКИЙ</strong>
+              <span>6 yo‘nalishdagi zamonaviy o‘quv dasturlari</span>
+            </div>
+            <div class="trust-pill">
+              <strong>Kichik guruhlar</strong>
+              <span>Har bir o‘quvchiga individual yondashuv</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-main-frame">
+            <img
+              src="https://images.unsplash.com/photo-1516321165247-4aa89a48be28?w=1920&q=85"
+              alt="Zamonaviy o‘quv muhitida dars tayyorlayotgan o‘quvchi va yorug‘ stol"
+              class="hero-img"
+              loading="eager"
+            />
+            <div class="hero-floating-card top-card">
+              <span class="badge-red">TOPIK &amp; IELTS</span>
+              <p>Maqsadli imtihon tayyorgarligi</p>
+            </div>
+            <div class="hero-floating-card bottom-card">
+              <span class="badge-navy" lang="ko">서울 스터디</span>
+              <p>Andijondagi intizomli va ilhomlantiruvchi muhit</p>
+            </div>
+          </div>
+
+          <div class="hero-mini-gallery">
+            <figure class="mini-photo-card">
+              <img
+                src="https://images.unsplash.com/photo-1519974719765-e6559eac2575?ixlib=rb-1.2.1&auto=format&fit=crop&w=750&q=80"
+                alt="Dars mashg‘ulotlari uchun tayyorlangan zamonaviy stol va o‘quv jihozlari"
+                loading="lazy"
+              />
+              <figcaption>Qulay o‘quv joylari</figcaption>
+            </figure>
+            <figure class="mini-photo-card">
+              <img
+                src="https://images.unsplash.com/photo-1533900298318-6b8da08a523e"
+                alt="Kechki yoritilgan zamonaviy shahar ko‘rinishi va xalqaro imkoniyatlar ramzi"
+                loading="lazy"
+              />
+              <figcaption>Xalqaro ufqlar</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+
+      <!-- Animatsiyali statistika -->
+      <div class="container">
+        <div class="stats-bar" aria-label="Markaz ko‘rsatkichlari">
+          <div class="stat-item">
+            <span class="stat-number" data-target="6">0</span>
+            <span class="stat-label">Asosiy til va imtihon yo‘nalishi</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" data-target="12">0</span>
+            <span class="stat-label">Kichik guruhlarda o‘quvchilar soni (maks.)</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" data-target="100" data-suffix="%">0%</span>
+            <span class="stat-label">Amaliy nutq va test mashqlariga e’tibor</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" data-target="24" data-suffix="+">0+</span>
+            <span class="stat-label">Haftalik dars va qo‘shimcha speaking/mock soatlari</span>
+          </div>
+        </div>
+        <p class="sample-disclaimer-inline">
+          * Eslatma: Rasmiy tasdiqlanmagan ayrim ko‘rsatkichlar va ma’lumotlar namunaviy tavsif sifatida keltirilgan.
+        </p>
+      </div>
+    </section>
+
+    <!-- Biz haqimizda -->
+    <section id="about" class="section-block reveal-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">BIZ HAQIMIZDA</span>
+          <h2 class="section-title">Koreys intizomi va zamonaviy til ta’limi uyg‘unligi</h2>
+          <p class="section-subtitle">
+            Seoul Study Andijon shahrida bilim olishni intizomli, tushunarli va natijador jarayonga aylantirish maqsadida faoliyat yurituvchi o‘quv markazidir.
+          </p>
+        </div>
+
+        <div class="about-top-grid">
+          <div class="about-story-card">
+            <h3>Seoul Study tarixi va maqsadi</h3>
+            <p>
+              <strong>Tarix:</strong> Seoul Study g‘oyasi Andijon yoshlariga til o‘rganishda yuzaki yondashuv o‘rniga tizimli, bosqichma-bosqich va amaliy ta’lim berish maqsadida shakllangan. Markaz konsepsiyasida Seul ta’lim muhitidagi aniqlik, muntazamlik va izlanuvchanlik ruhiyati mujassam.
+            </p>
+            <p>
+              <strong>Maqsad:</strong> O‘quvchilarga nafaqat darslikdagi qoidalarni yodlatish, balki erkin muloqot qilish, xalqaro sertifikat imtihonlariga tayyorlanish va kelajakdagi o‘qish hamda kasbiy rejalari uchun mustahkam poydevor yaratish.
+            </p>
+            <p class="note-caption">
+              Izoh: Markazning aniq tashkil topgan sanasi va rasmiy statistik yutuqlari tasdiqlangan ma’lumotlar asosida yangilanishi mumkin bo‘lgan namunaviy tavsif hisoblanadi.
+            </p>
+          </div>
+
+          <div class="about-media-stack">
+            <img
+              src="https://images.unsplash.com/photo-1528208079124-a2387f039c99?ixlib=rb-1.2.1&auto=format&fit=crop&w=750&q=80"
+              alt="O‘quv darsliklari, daftarlar va dars tayyorlash jarayoni ko‘rinishi"
+              class="about-feature-img"
+              loading="lazy"
+            />
+            <div class="methodology-banner">
+              <h4>Ta’lim berish uslublari</h4>
+              <p>
+                Har bir dars nazariya, jonli muhokama, lug‘at boyitish va uy vazifalarini tahlil qilish bosqichlaridan iborat. Haftalik nazorat sinovlari o‘quvchining o‘sishini aniq ko‘rsatib boradi.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-features-grid">
+          <article class="feature-card">
+            <div class="feature-icon navy-bg" aria-hidden="true">01</div>
+            <h3>Markazning afzalliklari</h3>
+            <ul class="styled-list">
+              <li>Aniq o‘quv rejasi va bosqichma-bosqich dasturlar</li>
+              <li>Nutq, tinglab tushunish, o‘qish va yozish ko‘nikmalarining muvozanati</li>
+              <li>Oq, to‘q ko‘k va qizil urg‘ular bilan boyitilgan osoyishta o‘quv muhiti</li>
+            </ul>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon red-bg" aria-hidden="true">02</div>
+            <h3>O‘quvchilar uchun imkoniyatlar</h3>
+            <ul class="styled-list">
+              <li>Darajani aniqlash va yo‘nalish tanlash bo‘yicha dastlabki maslahat</li>
+              <li>Imtihon formatiga mos mashqlar (TOPIK va IELTS yo‘nalishlarida)</li>
+              <li>Mustaqil tayyorlanish va savol-javoblar uchun qulay muhit</li>
+            </ul>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon blue-bg" aria-hidden="true">03</div>
+            <h3>Koreya ta’lim madaniyati ruhi</h3>
+            <ul class="styled-list">
+              <li>Kundalik muntazamlik va izchil takrorlash tamoyili</li>
+              <li>Madaniy kontekst bilan tilni chuqurroq his etish</li>
+              <li>Maqsad sari intiluvchi o‘quvchilar hamjamiyati</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kurslar -->
+    <section id="courses" class="section-block section-tinted reveal-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">KURS DASTURLARI</span>
+          <h2 class="section-title">Sizga mos til va tayyorlov kursini tanlang</h2>
+          <p class="section-subtitle">
+            Qidiruv satri yoki kategoriya tugmalari orqali kurslarni saralang, batafsil ma’lumot bilan tanishing va bir tugma bilan ro‘yxatdan o‘ting.
+          </p>
+        </div>
+
+        <!-- Qidiruv va filtrlash paneli -->
+        <div class="courses-toolbar" role="region" aria-label="Kurslarni qidirish va filtrlash">
+          <div class="search-box">
+            <label for="courseSearchInput" class="sr-only">Kurs nomi yoki tavsifi bo‘yicha qidirish</label>
+            <span class="search-icon" aria-hidden="true">&#128269;</span>
+            <input
+              type="search"
+              id="courseSearchInput"
+              class="search-input"
+              placeholder="Kurs nomi yoki kalit so‘z bo‘yicha qidiring (masalan: Koreys, IELTS, TOPIK)..."
+              autocomplete="off"
+            />
+            <button type="button" id="clearSearchBtn" class="clear-search-btn" aria-label="Qidiruvni tozalash" hidden>&times;</button>
+          </div>
+
+          <div class="filter-pills" role="tablist" aria-label="Kurs kategoriyalari">
+            <button type="button" class="filter-pill active" data-filter="all">Barcha kurslar</button>
+            <button type="button" class="filter-pill" data-filter="language">Til kurslari</button>
+            <button type="button" class="filter-pill" data-filter="exam">Imtihon tayyorlov</button>
+            <button type="button" class="filter-pill" data-filter="beginner">Boshlang‘ich</button>
+          </div>
+        </div>
+
+        <p class="courses-count-bar" id="coursesCountText">6 ta kurs ko‘rsatilmoqda</p>
+
+        <!-- Kurs kartochkalari konteyneri (JS orqali boshqariladi) -->
+        <div class="courses-grid" id="coursesGrid"></div>
+
+        <div class="empty-state-box" id="noCoursesState" hidden>
+          <h3>Mos kurs topilmadi</h3>
+          <p>Qidiruv so‘zini o‘zgartirib ko‘ring yoki barcha kurslarni ko‘rsatish tugmasini bosing.</p>
+          <button type="button" class="btn btn-primary" id="resetCoursesFilterBtn">Filterni tiklash</button>
+        </div>
+
+        <p class="sample-disclaimer-block">
+          * Diqqat: Kurs davomiyligi, jadval va daraja ko‘rsatkichlari dastur rejasiga muvofiq mo‘ljallangan namunaviy ma’lumotlar asosida keltirilgan. Aniq guruh vaqtlari ro‘yxatdan o‘tish jarayonida tasdiqlanadi.
+        </p>
+      </div>
+    </section>
+
+    <!-- O‘qituvchilar -->
+    <section id="teachers" class="section-block reveal-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">USTOZLAR JAMOASI</span>
+          <h2 class="section-title">O‘qituvchilar</h2>
+          <p class="section-subtitle">
+            Haqiqiy o‘qituvchilar haqida tasdiqlanmagan shaxsiy ma’lumotlar kiritilmagan; quyidagi kartochkalar markaz o‘qituvchilari profili uchun tayyorlangan namuna shablonidir.
+          </p>
+        </div>
+
+        <div class="teachers-grid">
+          <article class="teacher-card">
+            <div class="teacher-photo-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+                alt="Koreys tili o‘qituvchisi profili uchun namunaviy portret rasm"
+                class="teacher-img"
+                loading="lazy"
+              />
+              <span class="sample-badge">Namuna profil</span>
+            </div>
+            <div class="teacher-body">
+              <h3 class="teacher-name">Ism va familiya kiritiladi (Koreys tili ustozi)</h3>
+              <p class="teacher-subject"><strong>Fan:</strong> Koreys tili va TOPIK tayyorlov</p>
+              <p class="teacher-meta"><strong>Tajriba va malaka:</strong> [Tajriba yili va sertifikat ma’lumoti kiritiladi]</p>
+              <p class="teacher-bio">
+                <strong>Qisqacha tarjimayi hol:</strong> O‘qituvchining ta’lim bosqichlari, dars o‘tish uslubi va o‘quvchilar bilan ishlash tajribasi haqida tasdiqlangan ma’lumot shu yerda joylashtiriladi.
+              </p>
+            </div>
+          </article>
+
+          <article class="teacher-card">
+            <div class="teacher-photo-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1495995424756-6a5a3f9e7543"
+                alt="Ingliz tili va IELTS o‘qituvchisi profili uchun namunaviy portret rasm"
+                class="teacher-img"
+                loading="lazy"
+              />
+              <span class="sample-badge">Namuna profil</span>
+            </div>
+            <div class="teacher-body">
+              <h3 class="teacher-name">Ism va familiya kiritiladi (Ingliz tili / IELTS)</h3>
+              <p class="teacher-subject"><strong>Fan:</strong> Ingliz tili va IELTS tayyorlov</p>
+              <p class="teacher-meta"><strong>Tajriba va malaka:</strong> [Tajriba yili va til darajasi ma’lumoti kiritiladi]</p>
+              <p class="teacher-bio">
+                <strong>Qisqacha tarjimayi hol:</strong> Ingliz tilida erkin nutqni rivojlantirish va imtihon strategiyalarini o‘rgatish bo‘yicha tasdiqlangan ma’lumotlar uchun ajratilgan maydon.
+              </p>
+            </div>
+          </article>
+
+          <article class="teacher-card">
+            <div class="teacher-photo-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1504276288612-c18c8df55e05"
+                alt="Rus tili va boshlang‘ich guruhlar o‘qituvchisi uchun namunaviy portret rasm"
+                class="teacher-img"
+                loading="lazy"
+              />
+              <span class="sample-badge">Namuna profil</span>
+            </div>
+            <div class="teacher-body">
+              <h3 class="teacher-name">Ism va familiya kiritiladi (Rus tili / Boshlang‘ich)</h3>
+              <p class="teacher-subject"><strong>Fan:</strong> Rus tili va boshlang‘ich til kurslari</p>
+              <p class="teacher-meta"><strong>Tajriba va malaka:</strong> [Tajriba yili va metodik tayyorgarlik kiritiladi]</p>
+              <p class="teacher-bio">
+                <strong>Qisqacha tarjimayi hol:</strong> Yangi boshlovchilar bilan ishlash, talaffuz va kundalik muloqot ko‘nikmalarini shakllantirish bo‘yicha ma’lumot shu qismda ko‘rsatiladi.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galereya -->
+    <section id="gallery" class="section-block section-tinted reveal-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">VIZUAL GALEREYA</span>
+          <h2 class="section-title">Galereya</h2>
+          <p class="section-subtitle">
+            O‘quv xonalari, dars jarayonlari, o‘quvchilar muhiti, tadbirlar va markaz ichki ko‘rinishiga oid tasvirlar. Rasmlarni bosib kattalashtirib ko‘rishingiz mumkin.
+          </p>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+          <figure class="gallery-item" data-index="0">
+            <div class="gallery-img-box">
+              <img
+                src="https://images.unsplash.com/photo-1516321165247-4aa89a48be28?w=1920&q=85"
+                alt="Yorug‘ yoritilgan zamonaviy o‘quv xonasi va ish stoli muhiti"
+                loading="lazy"
+              />
+              <span class="gallery-zoom-hint">Kattalashtirish</span>
+            </div>
+            <figcaption>
+              <span class="gallery-cat">O‘quv xonalari</span>
+              <strong>Zamonaviy o‘quv xonasi va yorug‘lik muhiti</strong>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-index="1">
+            <div class="gallery-img-box">
+              <img
+                src="https://images.unsplash.com/photo-1528208079124-a2387f039c99?ixlib=rb-1.2.1&auto=format&fit=crop&w=750&q=80"
+                alt="Dars jarayonida foydalaniladigan kitoblar, daftarlar va o‘quv qurollari"
+                loading="lazy"
+              />
+              <span class="gallery-zoom-hint">Kattalashtirish</span>
+            </div>
+            <figcaption>
+              <span class="gallery-cat">Dars jarayonlari</span>
+              <strong>Kitoblar va tizimli dars tayyorgarligi</strong>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-index="2">
+            <div class="gallery-img-box">
+              <img
+                src="https://images.unsplash.com/photo-1519974719765-e6559eac2575?ixlib=rb-1.2.1&auto=format&fit=crop&w=750&q=80"
+                alt="O‘quvchilarning mustaqil ishlashi uchun mo‘ljallangan ixcham o‘quv burchagi"
+                loading="lazy"
+              />
+              <span class="gallery-zoom-hint">Kattalashtirish</span>
+            </div>
+            <figcaption>
+              <span class="gallery-cat">Markazning ichki ko‘rinishi</span>
+              <strong>O‘quvchilar uchun qulay o‘quv burchagi</strong>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-index="3">
+            <div class="gallery-img-box">
+              <img
+                src="https://images.unsplash.com/photo-1533900298318-6b8da08a523e"
+                alt="Koreya va xalqaro shahar madaniyatini aks ettiruvchi yorqin ko‘cha manzarasi"
+                loading="lazy"
+              />
+              <span class="gallery-zoom-hint">Kattalashtirish</span>
+            </div>
+            <figcaption>
+              <span class="gallery-cat">Koreya madaniyati va tadbirlar</span>
+              <strong>Koreya madaniyati va xalqaro ufqlar ilhomi</strong>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-index="4">
+            <div class="gallery-img-box">
+              <img
+                src="https://images.unsplash.com/photo-1495995424756-6a5a3f9e7543"
+                alt="O‘quvchilar bilan mashg‘ulot va maslahat jarayonidagi ustoz tasviri"
+                loading="lazy"
+              />
+              <span class="gallery-zoom-hint">Kattalashtirish</span>
+            </div>
+            <figcaption>
+              <span class="gallery-cat">O‘quvchilar va ustozlar</span>
+              <strong>Muloqot va yo‘l-yo‘riq mashg‘ulotlari</strong>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-index="5">
+            <div class="gallery-img-box">
+              <img
+                src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97"
+                alt="Zamonaviy o‘quv va tadbir tayyorgarligi jarayonidagi ish joyi"
+                loading="lazy"
+              />
+              <span class="gallery-zoom-hint">Kattalashtirish</span>
+            </div>
+            <figcaption>
+              <span class="gallery-cat">Tadbirlar va amaliyot</span>
+              <strong>Taqdimot, klub va madaniy tadbirlarga tayyorgarlik</strong>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- O‘quvchilar fikrlari -->
+    <section id="reviews" class="section-block reveal-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">SHARHLAR</span>
+          <h2 class="section-title">O‘quvchilar fikrlari</h2>
+          <p class="section-subtitle">
+            Quyidagi fikrlar veb-sayt dizayni va foydalanuvchi tajribasini ko‘rsatish uchun tayyorlangan namunaviy sharhlardir (haqiqiy tasdiqlangan fikrlar emas).
+          </p>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="review-top">
+              <span class="review-tag">Namunaviy fikr · Koreys tili</span>
+              <span class="review-stars" aria-label="5 baho">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+            </div>
+            <blockquote class="review-quote">
+              “Alifboni o‘rganishdan boshlab gap tuzishgacha bo‘lgan jarayon tushunarli va tartibli tashkil etilgan. Darslarda faol qatnashishga undaydigan muhit bor.”
+            </blockquote>
+            <div class="review-author">
+              <strong>O‘quvchi namunasi #1</strong>
+              <span>Andijon · Koreys tili guruhi</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-top">
+              <span class="review-tag">Namunaviy fikr · Ingliz / IELTS</span>
+              <span class="review-stars" aria-label="5 baho">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+            </div>
+            <blockquote class="review-quote">
+              “Muntazam mashqlar va xatolar ustida ishlash o‘qish va tinglash bo‘limlarida ishonchni oshirdi. Har hafta o‘z darajamni ko‘rib borish qulay bo‘ldi.”
+            </blockquote>
+            <div class="review-author">
+              <strong>O‘quvchi namunasi #2</strong>
+              <span>Andijon · Tayyorlov yo‘nalishi</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-top">
+              <span class="review-tag">Namunaviy fikr · Boshlang‘ich kurs</span>
+              <span class="review-stars" aria-label="5 baho">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+            </div>
+            <blockquote class="review-quote">
+              “Avval til o‘rganishni kechiktirib yurardim. Kichik guruhda dars o‘tish va bosqichma-bosqich tushuntirish menga tez moslashishga yordam berdi.”
+            </blockquote>
+            <div class="review-author">
+              <strong>O‘quvchi namunasi #3</strong>
+              <span>Andijon · Boshlang‘ich til kursi</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Aloqa -->
+    <section id="contact" class="section-block section-tinted reveal-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">BOG‘LANISH</span>
+          <h2 class="section-title">Aloqa va manzil (Andijon shahri)</h2>
+          <p class="section-subtitle">
+            Savollaringiz bormi yoki kursga yozilmoqchimisiz? Quyidagi ma’lumotlar orqali bog‘laning yoki murojaat shaklini to‘ldiring.
+          </p>
+        </div>
+
+        <div class="contact-layout">
+          <div class="contact-info-panel">
+            <div class="contact-card">
+              <h3>Manzil va aloqa ma’lumotlari</h3>
+              <p class="placeholder-note">
+                Eslatma: Quyidagi manzil, telefon, Telegram va Instagram ma’lumotlari keyinchalik haqiqiy rekvizitlar bilan almashtirilishi uchun ajratilgan maydonlardir.
+              </p>
+
+              <ul class="contact-details-list">
+                <li>
+                  <span class="contact-label">Shahar / Manzil:</span>
+                  <strong>O‘zbekiston Respublikasi, Andijon shahri — [Aniq ko‘cha va mo‘ljal kiritiladi]</strong>
+                </li>
+                <li>
+                  <span class="contact-label">Telefon raqami:</span>
+                  <strong>[+998 (XX) XXX-XX-XX — telefon raqami kiritiladi]</strong>
+                </li>
+                <li>
+                  <span class="contact-label">Telegram:</span>
+                  <a href="#contact" id="telegramPlaceholderLink" class="social-inline-link">[Telegram havolasi / @username kiritiladi]</a>
+                </li>
+                <li>
+                  <span class="contact-label">Instagram:</span>
+                  <a href="#contact" id="instagramPlaceholderLink" class="social-inline-link">[Instagram havolasi / @username kiritiladi]</a>
+                </li>
+              </ul>
+            </div>
+
+            <div class="map-placeholder-box" role="region" aria-label="Google Maps xaritasi joyi">
+              <div class="map-placeholder-inner">
+                <span class="map-pin" aria-hidden="true">&#128205;</span>
+                <h4>Google Maps xaritasi uchun joy</h4>
+                <p>
+                  Andijon shahridagi <strong>Seoul Study</strong> o‘quv markazining aniq joylashuvi tasdiqlangach, bu blokga Google Maps <code>&lt;iframe&gt;</code> kodi joylashtiriladi.
+                </p>
+                <span class="map-coords-tag">Lokatsiya: Andijon shahri (keyinchalik ulanadi)</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Murojaat yuborish shakli -->
+          <div class="contact-form-panel">
+            <form id="contactForm" class="form-card" novalidate>
+              <h3>Murojaat yuborish shakli</h3>
+              <p class="form-desc">
+                Savolingizni yoki qiziqayotgan yo‘nalishingizni qoldiring. (Veb-saytda alohida server/backend ulanmagani sababli xabar haqiqiy ma’lumotlar bazasiga yuborilmaydi.)
+              </p>
+
+              <div class="form-group">
+                <label for="contactName">Ism va familiya <span class="req">*</span></label>
+                <input
+                  type="text"
+                  id="contactName"
+                  name="name"
+                  placeholder="Masalan: Urayimov Ulug'bek"
+                  required
+                />
+                <small class="error-msg" id="contactNameError"></small>
+              </div>
+
+              <div class="form-group">
+                <label for="contactPhone">Telefon raqami <span class="req">*</span></label>
+                <input
+                  type="tel"
+                  id="contactPhone"
+                  name="phone"
+                  placeholder="+998 77 259 29 50"
+                  required
+                />
+                <small class="error-msg" id="contactPhoneError"></small>
+              </div>
+
+              <div class="form-group">
+                <label for="contactCourse">Qiziqayotgan kurs</label>
+                <select id="contactCourse" name="course">
+                  <option value="">Yo‘nalishni tanlang (ixtiyoriy)</option>
+                  <option value="Koreys tili">Koreys tili</option>
+                  <option value="Ingliz tili">Ingliz tili</option>
+                  <option value="Rus tili">Rus tili</option>
+                  <option value="IELTS tayyorlov kurslari">IELTS tayyorlov kurslari</option>
+                  <option value="TOPIK tayyorlov kurslari">TOPIK tayyorlov kurslari</option>
+                  <option value="Boshlang‘ich til kurslari">Boshlang‘ich til kurslari</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="contactMessage">Xabar yoki savol <span class="req">*</span></label>
+                <textarea
+                  id="contactMessage"
+                  name="message"
+                  rows="4"
+                  placeholder="Dars jadvali, narxlar yoki kurs haqida savolingizni yozing..."
+                  required
+                ></textarea>
+                <small class="error-msg" id="contactMessageError"></small>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full">Murojaat yuborish</button>
+
+              <div class="form-feedback info-box" id="contactFeedback" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo-row">
+          <span class="brand-mark-sm" aria-hidden="true">SS</span>
+          <div>
+            <strong>SEOUL STUDY</strong>
+            <small class="brand-kr" lang="ko">서울 스터디</small>
+          </div>
+        </div>
+        <p>
+          Kelajagingiz sari birinchi qadamni Seoul Study bilan boshlang! Andijon shahridagi zamonaviy til va tayyorlov markazi.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Bo‘limlar</h4>
+        <ul>
+          <li><a href="#home">Bosh sahifa</a></li>
+          <li><a href="#about">Biz haqimizda</a></li>
+          <li><a href="#courses">Kurslar</a></li>
+          <li><a href="#teachers">O‘qituvchilar</a></li>
+          <li><a href="#gallery">Galereya</a></li>
+          <li><a href="#reviews">Fikrlar</a></li>
+          <li><a href="#contact">Aloqa</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h4>Kurslar</h4>
+        <ul>
+          <li><a href="#courses">Koreys tili</a></li>
+          <li><a href="#courses">Ingliz tili</a></li>
+          <li><a href="#courses">Rus tili</a></li>
+          <li><a href="#courses">IELTS tayyorlov kurslari</a></li>
+          <li><a href="#courses">TOPIK tayyorlov kurslari</a></li>
+          <li><a href="#courses">Boshlang‘ich til kurslari</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="currentYear">2026</span> Seoul Study (Andijon). Barcha huquqlar himoyalangan.</p>
+      <p class="footer-note">HTML5 · CSS3 · Vanilla JavaScript (ES6+)</p>
+    </div>
+  </footer>
+
+  <!-- Kurs batafsil ma'lumoti modali -->
+  <div class="modal-backdrop" id="courseDetailModal" role="dialog" aria-modal="true" aria-labelledby="courseDetailTitle" hidden>
+    <div class="modal-dialog modal-lg">
+      <button type="button" class="modal-close-btn" id="closeCourseDetailBtn" aria-label="Oynani yopish">&times;</button>
+      <div class="course-detail-layout">
+        <div class="course-detail-img-wrap">
+          <img id="courseDetailImg" src="" alt="" />
+        </div>
+        <div class="course-detail-body">
+          <span class="modal-kicker" id="courseDetailCategory">KURS TAVSIFI</span>
+          <h3 id="courseDetailTitle"></h3>
+          <p id="courseDetailDesc" class="modal-desc"></p>
+          <dl class="detail-meta-list">
+            <div>
+              <dt>Davomiyligi:</dt>
+              <dd id="courseDetailDuration"></dd>
+            </div>
+            <div>
+              <dt>Darajasi:</dt>
+              <dd id="courseDetailLevel"></dd>
+            </div>
+          </dl>
+          <div class="detail-syllabus">
+            <h4>Dastur yo‘nalishlari (namunaviy reja):</h4>
+            <ul id="courseDetailTopics" class="styled-list"></ul>
+          </div>
+          <div class="modal-actions">
+            <button type="button" class="btn btn-primary" id="detailEnrollBtn">Ushbu kursga yozilish</button>
+            <button type="button" class="btn btn-outline" id="detailCloseSecondaryBtn">Yopish</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Kursga ro'yxatdan o'tish modali -->
+  <div class="modal-backdrop" id="enrollModal" role="dialog" aria-modal="true" aria-labelledby="enrollModalTitle" hidden>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close-btn" id="closeEnrollModalBtn" aria-label="Ro‘yxatdan o‘tish oynasini yopish">&times;</button>
+      <span class="modal-kicker">ONLAYN ARIZA</span>
+      <h3 id="enrollModalTitle">Kursga ro‘yxatdan o‘tish</h3>
+      <p class="modal-desc">
+        Ism-familiyangizni, telefon raqamingizni va qiziqayotgan kursingizni tanlang. (Backend ulanmagani sababli ma’lumotlar faqat shu brauzer oynasida ko‘rib chiqiladi va serverga yuborilmaydi.)
+      </p>
+
+      <form id="enrollForm" novalidate>
+        <div class="form-group">
+          <label for="enrollFullName">O‘quvchining ism-familiyasi <span class="req">*</span></label>
+          <input
+            type="text"
+            id="enrollFullName"
+            name="fullName"
+            placeholder="Masalan: Madina Abdullayeva"
+            required
+          />
+          <small class="error-msg" id="enrollNameError"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="enrollPhone">Telefon raqami <span class="req">*</span></label>
+          <input
+            type="tel"
+            id="enrollPhone"
+            name="phone"
+            placeholder="+998 91 234 56 78"
+            required
+          />
+          <small class="error-msg" id="enrollPhoneError"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="enrollCourseSelect">Qiziqayotgan kurs <span class="req">*</span></label>
+          <select id="enrollCourseSelect" name="course" required>
+            <option value="">Kursni tanlang</option>
+            <option value="Koreys tili">Koreys tili</option>
+            <option value="Ingliz tili">Ingliz tili</option>
+            <option value="Rus tili">Rus tili</option>
+            <option value="IELTS tayyorlov kurslari">IELTS tayyorlov kurslari</option>
+            <option value="TOPIK tayyorlov kurslari">TOPIK tayyorlov kurslari</option>
+            <option value="Boshlang‘ich til kurslari">Boshlang‘ich til kurslari</option>
+          </select>
+          <small class="error-msg" id="enrollCourseError"></small>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full">Ro‘yxatdan o‘tishni tasdiqlash</button>
+
+        <div class="form-feedback info-box" id="enrollFeedback" role="status" aria-live="polite" hidden></div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Galereya Lightbox modali -->
+  <div class="lightbox-backdrop" id="lightboxModal" role="dialog" aria-modal="true" aria-label="Galereya rasmini kattalashtirilgan ko‘rinishda ko‘rish" hidden>
+    <button type="button" class="lightbox-close" id="lightboxCloseBtn" aria-label="Kattalashtirilgan rasmni yopish">&times;</button>
+    <button type="button" class="lightbox-nav prev" id="lightboxPrevBtn" aria-label="Oldingi rasm">&#8249;</button>
+    <figure class="lightbox-figure">
+      <img id="lightboxImg" src="" alt="" />
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+    <button type="button" class="lightbox-nav next" id="lightboxNextBtn" aria-label="Keyingi rasm">&#8250;</button>
+  </div>
+
+  <!-- Yuqoriga qaytish tugmasi -->
+  <button type="button" class="scroll-top-btn" id="scrollTopBtn" aria-label="Sahifa yuqorisiga qaytish" hidden>
+    &#8593;
+  </button>
+
+  <script src="index.js"></script>
+</body>
+</html>

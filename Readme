@@ -1,0 +1,24 @@
+SEOUL STUDY — ANDIJON SHAHRIDAGI O‘QUV MARKAZI VEB-SAYTI
+========================================================
+
+1. PAPKA TUZILISHI
+Seoul-Study/
+├── index.html
+├── style.css
+├── script.js
+└── README.txt
+
+2. FOYDALANILGAN TEXNOLOGIYALAR
+- HTML5
+- CSS3 (CSS o‘zgaruvchilari, Grid/Flexbox, moslashuvchan dizayn, animatsiyalar)
+- Vanilla JavaScript (ES6+)
+Hech qanday tashqi frontend framework (React, Vue, Angular) yoki backend texnologiyasi ishlatilmagan.
+
+3. SAYTNI ISHGA TUSHIRISH
+- `index.html` faylini istalgan zamonaviy veb-brauzerda (Chrome, Edge, Firefox, Safari) oching yoki VS Code Live Server orqali ishga tushiring.
+- Barcha rasmlar HTTPS havolalar orqali yuklanadi (internet aloqasi tavsiya etiladi). Agar biror rasm yuklanmasa, `script.js` ichidagi zaxira rasm mexanizmi ishga tushadi.
+
+4. KEYINCHALIK YANGILANISHI KERAK BO‘LGAN MAYDONLAR
+- O‘qituvchilar bo‘limida (`index.html`, `#teachers`): tasdiqlanmagan shaxsiy ma’lumotlar o‘rniga haqiqiy o‘qituvchilarning ism-familiyasi, tajribasi, sertifikatlari va tarjimayi holini kiriting.
+- Aloqa bo‘limida (`index.html`, `#contact`): Andijon shahridagi aniq ko‘cha/manzil, telefon raqami, Telegram va Instagram havolalari hamda Google Maps `<iframe>` kodini joylashtiring.
+- Ro‘yxatdan o‘tish va murojaat formalariga haqiqiy arizalarni qabul qilish uchun keyinchalik backend API yoki Telegram bot webhook ulanishi mumkin.
